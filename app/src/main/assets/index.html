@@ -2220,6 +2220,9 @@ const buildReverbIR = (ctx, decay) => {
 const reverbCache = {};
 
 const playClick = (variant = 0, context = 'realtime', kitId = activeKitId, preview = false) => {
+  // Silent inside another page, like the site's live preview: its mute button is out
+  // of reach there, and it would tick over the full clock in another tab
+  if (window.self !== window.top) return;
   // Mute silences the board; a preview in Settings always plays
   if (soundMuted && !preview) return;
   // Browsers only allow audio after a tap, click or key press

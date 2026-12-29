@@ -50,7 +50,7 @@ With the controls showing, each row gets a handle on the left to drag it up or d
 
 - **Cities:** search by city, country or time zone. Tap a city to add it, and tap it again to remove it. Your home city is marked HOME.
 - **Colours:** pick a colour for the characters and one for the accent (buttons and highlights). Each has presets plus a rainbow swatch for any colour you like. You can also switch the backlit glow off, or reset everything.
-- **Sound:** choose one of three flap sounds. Press play to hear a single flap; previews play even when the board is muted.
+- **Sound:** choose one of three flap sounds. Press play to hear a single flap; previews play even when the board is muted. The clock stays silent when it's shown inside another page, such as the live preview on its site.
 - **Shortcuts:** the keyboard, mouse and touch controls in one place.
 
 Everything is saved in your browser. Browsers only allow sound after you've clicked, tapped or pressed a key, so the flaps start clicking after your first interaction.

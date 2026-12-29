@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026-12-29)
+
+### Fixed
+- **Live previews are silent.** A preview of the clock inside another page, like the one on its site, could play the flap sounds after a tap on that page, and kept ticking in the background when you opened the full clock, where the mute button couldn't reach it. A clock inside another page now never makes a sound.
+
 ## 1.0.2 (2026-11-26)
 
 ### Fixed
